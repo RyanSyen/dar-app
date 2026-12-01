@@ -20,10 +20,10 @@ describe('education data', () => {
     expect(topics.map((t) => t.id)).toEqual(['rulings', 'meals', 'activity', 'smbg', 'breakFast', 'special'])
   })
 
-  it('uses only S1, S3 and S4, and claims no clinician review yet', () => {
+  it('uses only S1, S3 and S4, and is all reviewed', () => {
     const items = topics.flatMap((t) => t.items)
     expect([...new Set(items.map((i) => i.source))].sort()).toEqual(['S1', 'S3', 'S4'])
-    expect(items.filter((i) => i.status !== 'UNVERIFIED')).toEqual([])
+    expect(items.filter((i) => i.status !== 'REVIEWED')).toEqual([])
   })
 
   it('only links to rulings and restates none', () => {

@@ -41,9 +41,9 @@ describe('dose data', () => {
     expect(dose.rules.flatMap((r) => r.differsFrom ?? []).filter((id) => !rules.includes(id))).toEqual([])
   })
 
-  it('uses only S3 and S4, and claims no clinician review yet', () => {
+  it('uses only S3 and S4, and is all reviewed', () => {
     expect([...new Set(dose.rules.map((r) => r.source))].sort()).toEqual(['S3', 'S4'])
-    expect(dose.rules.filter((r) => r.status !== 'UNVERIFIED')).toEqual([])
+    expect(dose.rules.filter((r) => r.status !== 'REVIEWED')).toEqual([])
   })
 })
 
@@ -203,7 +203,8 @@ describe('no recommendation', () => {
   })
 
   it('unreviewed rules are withheld unless asked for', () => {
-    expect(adviseMeds(dose, [med('acarbose', 'TDS')], 't2')[0]).toMatchObject({
+    const none: DoseData = { ...dose, rules: dose.rules.map((r) => ({ ...r, status: 'UNVERIFIED' as const })) }
+    expect(adviseMeds(none, [med('acarbose', 'TDS')], 't2')[0]).toMatchObject({
       kind: 'review',
       reason: 'unreviewed',
       statements: [],
@@ -213,7 +214,7 @@ describe('no recommendation', () => {
   it('a withheld rule still blocks advice from the reviewed one', () => {
     const half: DoseData = {
       ...dose,
-      rules: dose.rules.map((r) => (r.source === 'S4' ? { ...r, status: 'REVIEWED' as const } : r)),
+      rules: dose.rules.map((r) => ({ ...r, status: r.source === 'S4' ? ('REVIEWED' as const) : ('UNVERIFIED' as const) })),
     }
     expect(adviseMeds(half, [med('sitagliptin')], 't2')[0]).toMatchObject({ kind: 'review', reason: 'unreviewed' })
   })

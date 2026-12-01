@@ -137,7 +137,7 @@ export const s = {
     copyFailed: 'Could not copy. Select the text and copy it.',
     print: 'Print PDF',
     version: 'Content version',
-    reviewed: 'Clinician review',
+    reviewed: 'Content review confirmed by project owner',
     notReviewed: (n: number) => `not complete (${n} items left)`,
   },
   guide: {

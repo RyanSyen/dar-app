@@ -60,8 +60,8 @@ describe('risk data', () => {
     expect(qs.filter((q) => q.select === 'many').map((q) => q.id)).toEqual(['treatment'])
   })
 
-  it('claims no clinician review yet', () => {
-    expect(qs.flatMap((q) => q.options).filter((o) => o.status !== 'UNVERIFIED')).toEqual([])
+  it('is all reviewed', () => {
+    expect(qs.flatMap((q) => q.options).filter((o) => o.status !== 'REVIEWED')).toEqual([])
   })
 })
 

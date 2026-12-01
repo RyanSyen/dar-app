@@ -32,8 +32,8 @@ describe('texts', () => {
     expect(validate.errors).toBeNull()
   })
 
-  it('claim no clinician review yet', () => {
-    expect(Object.values(texts).map((t) => t.status)).toEqual(Array(4).fill('UNVERIFIED'))
+  it('are all reviewed', () => {
+    expect(Object.values(texts).map((t) => t.status)).toEqual(Array(4).fill('REVIEWED'))
   })
 })
 
@@ -112,7 +112,8 @@ describe('medication card', () => {
   })
 
   it('withholds advice from unreviewed rules', () => {
-    const t = planText(buildPlan({ risk: null, texts, meds: [med()], advice: adviseMeds(dose, [med()], 't2') }))
+    const none = { ...dose, rules: dose.rules.map((r) => ({ ...r, status: 'UNVERIFIED' as const })) }
+    const t = planText(buildPlan({ risk: null, texts, meds: [med()], advice: adviseMeds(none, [med()], 't2') }))
     expect(t).toContain('No recommendation, clinician review required')
     expect(t).not.toContain('No change')
   })
@@ -165,10 +166,13 @@ describe('content review', () => {
     expect(contentReview([item, { ...item, date: '2027-01-05' }, item])).toEqual({ unreviewed: 0, latest: '2027-01-05' })
   })
 
-  it('counts every clinical item in this repository today', () => {
+  it('counts every clinical item in this repository, and all are reviewed', () => {
     const options = (riskData as Question[]).flatMap((q) => q.options).length
     const lessons = educationData.flatMap((topic) => topic.items as object[]).length
     const expected = options + dose.rules.length + Object.keys(texts).length + lessons
-    expect(contentReview([riskData, doseData, textData, educationData]).unreviewed).toBe(expected)
+    const all = [riskData, doseData, textData, educationData]
+    const none = JSON.parse(JSON.stringify(all).replaceAll('"REVIEWED"', '"UNVERIFIED"'))
+    expect(contentReview(none).unreviewed).toBe(expected)
+    expect(contentReview(all).unreviewed).toBe(0)
   })
 })

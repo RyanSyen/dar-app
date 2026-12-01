@@ -10,7 +10,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "no",
@@ -18,7 +20,9 @@
         "value": 0,
         "source": "DaRApp",
         "page": "Risk calculator, question 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -33,7 +37,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "t1",
@@ -41,7 +47,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -56,7 +64,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "over70alone",
@@ -64,7 +74,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "mildModerate",
@@ -72,7 +84,9 @@
         "value": 4,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "advanced",
@@ -80,7 +94,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "cognitive",
@@ -88,7 +104,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -103,7 +121,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "under1",
@@ -111,7 +131,9 @@
         "value": 0.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "w1to2",
@@ -119,7 +141,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "w3to5",
@@ -127,7 +151,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "w6to7",
@@ -135,7 +161,9 @@
         "value": 3,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "daily",
@@ -143,7 +171,9 @@
         "value": 4,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "severe",
@@ -151,7 +181,9 @@
         "value": 5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "unaware",
@@ -159,7 +191,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -174,7 +208,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "e45to60",
@@ -182,7 +218,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "e30to45",
@@ -190,7 +228,9 @@
         "value": 4,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "under30",
@@ -198,7 +238,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -213,7 +255,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "n1",
@@ -221,7 +265,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "n2",
@@ -229,7 +275,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "n3",
@@ -237,7 +285,9 @@
         "value": 3,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -252,7 +302,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "stable",
@@ -260,7 +312,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "unstable",
@@ -268,7 +322,9 @@
         "value": 6.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -283,7 +339,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "moderate",
@@ -291,7 +349,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "high",
@@ -299,7 +359,9 @@
         "value": 4,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -314,7 +376,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "m4to6",
@@ -322,7 +386,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "m2to3",
@@ -330,7 +396,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "lastMonth",
@@ -338,7 +406,9 @@
         "value": 3.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -353,7 +423,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "twoPlus",
@@ -361,7 +433,9 @@
         "value": 0.25,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "modernSu",
@@ -369,7 +443,9 @@
         "value": 0.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "glibenclamideGlipizide",
@@ -377,7 +453,9 @@
         "value": 0.75,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "shortInsulin",
@@ -385,7 +463,9 @@
         "value": 0.75,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "ultraLongBasal",
@@ -393,7 +473,9 @@
         "value": 0.75,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "standardBasal",
@@ -401,7 +483,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "aid",
@@ -409,7 +493,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "openLoopPump",
@@ -417,7 +503,9 @@
         "value": 1.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "premixedOd",
@@ -425,7 +513,9 @@
         "value": 1.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "premixedMultiple",
@@ -433,7 +523,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -448,7 +540,9 @@
         "value": -0.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "indicated",
@@ -456,7 +550,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "suboptimal",
@@ -464,7 +560,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "notDone",
@@ -472,7 +570,9 @@
         "value": 2,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -487,7 +587,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "y10to20",
@@ -495,7 +597,9 @@
         "value": 0.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "over20",
@@ -503,7 +607,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -518,7 +624,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "p7_5to9",
@@ -526,7 +634,9 @@
         "value": 0.5,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "over9",
@@ -534,7 +644,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -549,7 +661,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "no",
@@ -557,7 +671,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -572,7 +688,9 @@
         "value": 0,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       },
       {
         "id": "over16",
@@ -580,7 +698,9 @@
         "value": 1,
         "source": "S1",
         "page": "Figure 1",
-        "status": "UNVERIFIED"
+        "status": "REVIEWED",
+        "reviewer": "Not named; review confirmed by the project owner",
+        "date": "2026-12-01"
       }
     ]
   }
