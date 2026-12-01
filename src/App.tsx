@@ -96,6 +96,8 @@ export function App() {
   const inFlow = screen === 'flow'
   const title = inFlow ? STEP_TITLES[step] : TITLES[screen]
   const now = new Date()
+  const hijri = screen === 'home' ? hijriDate(now) : undefined
+  const days = screen === 'home' ? daysToRamadan(now) : undefined
   const homeButton = (
     <button type="button" className="round" onClick={() => go('home')}>
       <Icon name="home" />
@@ -175,9 +177,9 @@ export function App() {
               <strong>
                 {s.home.today} {now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
               </strong>
-              <strong className="accent">{hijriDate(now)}</strong>
-              <span>{s.home.weeks(daysToRamadan(now))}</span>
-              <small>{s.home.calculated}</small>
+              {hijri && <strong className="accent">{hijri}</strong>}
+              {days !== undefined && <span>{s.home.weeks(days)}</span>}
+              {hijri && <small>{s.home.calculated}</small>}
             </p>
             <button type="button" className="text" onClick={() => go('about')}>
               {s.home.about}
