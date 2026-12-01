@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Risk questions",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "label", "select", "options"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "label": { "type": "string", "minLength": 1 },
+      "select": { "enum": ["one", "many"] },
+      "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/option" } }
+    }
+  },
+  "$defs": {
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "value", "source", "page", "status"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "value": { "type": "number", "multipleOf": 0.25 },
+        "source": { "type": "string", "minLength": 1 },
+        "page": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["UNVERIFIED", "REVIEWED"] },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      },
+      "if": { "properties": { "status": { "const": "REVIEWED" } } },
+      "then": { "required": ["reviewer", "date"] }
+    }
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "drugs": [
+    {
+      "id": "metformin",
+      "name": "Metformin",
+      "drugClass": "Biguanides",
+      "unit": "mg"
+    },
+    {
+      "id": "metforminXr",
+      "name": "Metformin (extended-release)",
+      "drugClass": "Biguanides",
+      "unit": "mg"
+    },
+    {
+      "id": "gliclazide",
+      "name": "Gliclazide",
+      "drugClass": "Sulphonylureas",
+      "unit": "mg"
+    },
+    {
+      "id": "gliclazideMr",
+      "name": "Gliclazide (modified-release)",
+      "drugClass": "Sulphonylureas",
+      "unit": "mg"
+    },
+    {
+      "id": "glimepiride",
+      "name": "Glimepiride",
+      "drugClass": "Sulphonylureas",
+      "unit": "mg"
+    },
+    {
+      "id": "glipizide",
+      "name": "Glipizide",
+      "drugClass": "Sulphonylureas",
+      "unit": "mg"
+    },
+    {
+      "id": "glibenclamide",
+      "name": "Glibenclamide",
+      "drugClass": "Sulphonylureas",
+      "unit": "mg"
+    },
+    {
+      "id": "sitagliptin",
+      "name": "Sitagliptin",
+      "drugClass": "DPP-4 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "vildagliptin",
+      "name": "Vildagliptin",
+      "drugClass": "DPP-4 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "linagliptin",
+      "name": "Linagliptin",
+      "drugClass": "DPP-4 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "saxagliptin",
+      "name": "Saxagliptin",
+      "drugClass": "DPP-4 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "empagliflozin",
+      "name": "Empagliflozin",
+      "drugClass": "SGLT2 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "dapagliflozin",
+      "name": "Dapagliflozin",
+      "drugClass": "SGLT2 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "canagliflozin",
+      "name": "Canagliflozin",
+      "drugClass": "SGLT2 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "luseogliflozin",
+      "name": "Luseogliflozin",
+      "drugClass": "SGLT2 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "ertugliflozin",
+      "name": "Ertugliflozin",
+      "drugClass": "SGLT2 inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "pioglitazone",
+      "name": "Pioglitazone",
+      "drugClass": "Thiazolidinediones",
+      "unit": "mg"
+    },
+    {
+      "id": "rosiglitazone",
+      "name": "Rosiglitazone",
+      "drugClass": "Thiazolidinediones",
+      "unit": "mg"
+    },
+    {
+      "id": "acarbose",
+      "name": "Acarbose",
+      "drugClass": "Alpha-glucosidase inhibitors",
+      "unit": "mg"
+    },
+    {
+      "id": "repaglinide",
+      "name": "Repaglinide",
+      "drugClass": "Meglitinides",
+      "unit": "mg"
+    },
+    {
+      "id": "nateglinide",
+      "name": "Nateglinide",
+      "drugClass": "Meglitinides",
+      "unit": "mg"
+    },
+    {
+      "id": "semaglutideOral",
+      "name": "Semaglutide (oral)",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": "mg"
+    },
+    {
+      "id": "exenatide",
+      "name": "Exenatide",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "liraglutide",
+      "name": "Liraglutide",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "dulaglutide",
+      "name": "Dulaglutide",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "semaglutideSc",
+      "name": "Semaglutide (subcutaneous)",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "lixisenatide",
+      "name": "Lixisenatide",
+      "drugClass": "GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "tirzepatide",
+      "name": "Tirzepatide",
+      "drugClass": "GIP/GLP-1 receptor agonists",
+      "unit": null
+    },
+    {
+      "id": "aspart",
+      "name": "Insulin aspart",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "bolus"
+    },
+    {
+      "id": "lispro",
+      "name": "Insulin lispro",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "bolus"
+    },
+    {
+      "id": "glulisine",
+      "name": "Insulin glulisine",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "bolus"
+    },
+    {
+      "id": "regular",
+      "name": "Regular human insulin",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "bolus"
+    },
+    {
+      "id": "nph",
+      "name": "NPH insulin",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "basal"
+    },
+    {
+      "id": "glargine100",
+      "name": "Insulin glargine U100",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "basal"
+    },
+    {
+      "id": "glargine300",
+      "name": "Insulin glargine U300",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "basal"
+    },
+    {
+      "id": "detemir",
+      "name": "Insulin detemir",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "basal"
+    },
+    {
+      "id": "degludec",
+      "name": "Insulin degludec",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "basal"
+    },
+    {
+      "id": "premixed3070",
+      "name": "Premixed human insulin 30/70",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "premixed"
+    },
+    {
+      "id": "glargineLixisenatide",
+      "name": "Insulin glargine / lixisenatide",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "fixed"
+    },
+    {
+      "id": "aspartMix30",
+      "name": "Insulin aspart mix 30",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "premixed"
+    },
+    {
+      "id": "degludecAspart",
+      "name": "Insulin degludec / aspart",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "fixed"
+    },
+    {
+      "id": "lisproMix25",
+      "name": "Insulin lispro mix 25",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "premixed"
+    },
+    {
+      "id": "lisproMix50",
+      "name": "Insulin lispro mix 50",
+      "drugClass": "Insulin",
+      "unit": "U",
+      "insulinRole": "premixed"
+    }
+  ],
+  "rules": [
+    {
+      "id": "s4-agi",
+      "for": [
+        "acarbose"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-agi",
+      "for": [
+        "acarbose"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-metformin-bd",
+      "for": [
+        "metformin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED",
+      "frequency": "BD"
+    },
+    {
+      "id": "s4-metformin-tds",
+      "for": [
+        "metformin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Two thirds of the dose at iftar and one third at sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED",
+      "frequency": "TDS",
+      "differsFrom": [
+        "s3-metformin"
+      ]
+    },
+    {
+      "id": "s3-metformin",
+      "for": [
+        "metformin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s4-metformin-tds"
+      ]
+    },
+    {
+      "id": "s4-metformin-xr",
+      "for": [
+        "metforminXr"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Full dose at iftar, none at sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s3-metformin-xr"
+      ]
+    },
+    {
+      "id": "s3-metformin-xr",
+      "for": [
+        "metforminXr"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s4-metformin-xr"
+      ]
+    },
+    {
+      "id": "s4-dpp4",
+      "for": [
+        "sitagliptin",
+        "vildagliptin",
+        "linagliptin",
+        "saxagliptin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s3-dpp4"
+      ]
+    },
+    {
+      "id": "s3-dpp4",
+      "for": [
+        "sitagliptin",
+        "vildagliptin",
+        "linagliptin",
+        "saxagliptin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Switch timing to iftar.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s4-dpp4"
+      ]
+    },
+    {
+      "id": "s4-meglitinides",
+      "for": [
+        "repaglinide",
+        "nateglinide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-meglitinides",
+      "for": [
+        "repaglinide",
+        "nateglinide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-su",
+      "for": [
+        "glibenclamide",
+        "gliclazide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Iftar: no change. Sahur: reduce or omit.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-glibenclamide",
+      "for": [
+        "glibenclamide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Iftar: no change. Sahur: reduce or omit.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-gliclazide",
+      "for": [
+        "gliclazide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Iftar: no change. Sahur: reduce, omit or switch timing to iftar.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-su-once-daily",
+      "for": [
+        "gliclazideMr",
+        "glimepiride"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Switch timing to iftar.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-su-once-daily",
+      "for": [
+        "gliclazideMr",
+        "glimepiride"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Switch timing to iftar; may need to reduce the dose.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-sglt2",
+      "for": [
+        "empagliflozin",
+        "dapagliflozin",
+        "canagliflozin",
+        "luseogliflozin",
+        "ertugliflozin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No dose change. Switch timing to iftar.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-sglt2",
+      "for": [
+        "empagliflozin",
+        "dapagliflozin",
+        "canagliflozin",
+        "luseogliflozin",
+        "ertugliflozin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Switch timing to iftar.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-sglt2-caution",
+      "for": [
+        "empagliflozin",
+        "dapagliflozin",
+        "canagliflozin",
+        "luseogliflozin",
+        "ertugliflozin"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Risk of dehydration. Use with caution in diabetic kidney disease stage 3 or above.",
+      "source": "S3",
+      "page": "192",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-tzd",
+      "for": [
+        "pioglitazone",
+        "rosiglitazone"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Iftar: no change. Sahur: none.",
+      "source": "S4",
+      "page": "29",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s3-tzd"
+      ]
+    },
+    {
+      "id": "s3-tzd",
+      "for": [
+        "pioglitazone",
+        "rosiglitazone"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No change at iftar or sahur.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED",
+      "differsFrom": [
+        "s4-tzd"
+      ]
+    },
+    {
+      "id": "s4-glp1",
+      "for": [
+        "exenatide",
+        "liraglutide",
+        "dulaglutide",
+        "semaglutideSc",
+        "lixisenatide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No dose adjustment; preferably inject at iftar.",
+      "source": "S4",
+      "page": "28",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-glp1",
+      "for": [
+        "exenatide",
+        "liraglutide",
+        "dulaglutide",
+        "semaglutideSc",
+        "lixisenatide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "No dose modification; inject at iftar.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s3-glp1-data",
+      "for": [
+        "lixisenatide",
+        "dulaglutide"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Data on use during Ramadan are lacking.",
+      "source": "S3",
+      "page": "193",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "s4-basal",
+      "for": [
+        "nph",
+        "glargine100",
+        "glargine300",
+        "detemir",
+        "degludec"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Take at bedtime or after iftar. May need a lower dose if there is a risk of daytime hypoglycaemia.",
+      "source": "S4",
+      "page": "32",
+      "status": "UNVERIFIED",
+      "regimen": "basal-only"
+    },
+    {
+      "id": "s3-basal",
+      "for": [
+        "nph",
+        "glargine100",
+        "glargine300",
+        "detemir",
+        "degludec"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Take at bedtime or after iftar. May need a lower dose if there is a risk of daytime hypoglycaemia. If well or tightly controlled, a 15-30% reduction is suggested.",
+      "source": "S3",
+      "page": "194",
+      "status": "UNVERIFIED",
+      "regimen": "basal-only"
+    },
+    {
+      "id": "s4-premixed-od",
+      "for": [
+        "premixed3070",
+        "aspartMix30",
+        "lisproMix25",
+        "lisproMix50"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Inject the usual dose at iftar.",
+      "source": "S4",
+      "page": "32",
+      "status": "UNVERIFIED",
+      "regimen": "premixed",
+      "frequency": "OD"
+    },
+    {
+      "id": "s3-premixed-od",
+      "for": [
+        "premixed3070",
+        "aspartMix30",
+        "lisproMix25",
+        "lisproMix50"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Inject the usual dose at iftar.",
+      "source": "S3",
+      "page": "194",
+      "status": "UNVERIFIED",
+      "regimen": "premixed",
+      "frequency": "OD"
+    },
+    {
+      "id": "s4-premixed-bd-t1",
+      "for": [
+        "premixed3070",
+        "aspartMix30",
+        "lisproMix25",
+        "lisproMix50"
+      ],
+      "types": [
+        "t1"
+      ],
+      "advice": "Reverse the doses: morning dose at iftar and evening dose at sahur. Reduce the sahur dose by 20-50% to prevent daytime hypoglycaemia.",
+      "source": "S4",
+      "page": "32",
+      "status": "UNVERIFIED",
+      "regimen": "premixed",
+      "frequency": "BD"
+    },
+    {
+      "id": "s4-premixed-bd-t2",
+      "for": [
+        "premixed3070",
+        "aspartMix30",
+        "lisproMix25",
+        "lisproMix50"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Reverse the doses: morning dose at iftar and evening dose at sahur. Reduce the sahur dose by 20-50% to prevent daytime hypoglycaemia, or change to short or rapid acting insulin. Late afternoon hypoglycaemia may occur after that change.",
+      "source": "S4",
+      "page": "32",
+      "status": "UNVERIFIED",
+      "regimen": "premixed",
+      "frequency": "BD"
+    },
+    {
+      "id": "s3-premixed-bd",
+      "for": [
+        "premixed3070",
+        "aspartMix30",
+        "lisproMix25",
+        "lisproMix50"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Reverse the doses: morning dose at iftar (may need adjusting) and evening dose at sahur. Reduce the sahur dose by 20-50% to prevent daytime hypoglycaemia, or change to short or rapid acting insulin.",
+      "source": "S3",
+      "page": "194",
+      "status": "UNVERIFIED",
+      "regimen": "premixed",
+      "frequency": "BD"
+    },
+    {
+      "id": "s4-bb-basal",
+      "for": [
+        "nph",
+        "glargine100",
+        "glargine300",
+        "detemir",
+        "degludec"
+      ],
+      "types": [
+        "t1",
+        "t2"
+      ],
+      "advice": "Take at bedtime or any time after iftar. May need a lower dose if there is daytime hypoglycaemia.",
+      "source": "S4",
+      "page": "33",
+      "status": "UNVERIFIED",
+      "regimen": "basal-bolus"
+    },
+    {
+      "id": "s3-bb-basal",
+      "for": [
+        "nph",
+        "glargine100",
+        "glargine300",
+        "detemir",
+        "degludec"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Take at bedtime or any time after iftar. May need a lower dose if there is daytime hypoglycaemia.",
+      "source": "S3",
+      "page": "194",
+      "status": "UNVERIFIED",
+      "regimen": "basal-bolus"
+    },
+    {
+      "id": "s4-bb-bolus",
+      "for": [
+        "aspart",
+        "lispro",
+        "glulisine",
+        "regular"
+      ],
+      "types": [
+        "t1",
+        "t2"
+      ],
+      "advice": "Sahur: usual breakfast or lunch dose; may need a lower dose to avoid daytime hypoglycaemia. Lunch: omit. Iftar: usual dinner dose; may need a higher dose.",
+      "source": "S4",
+      "page": "33",
+      "status": "UNVERIFIED",
+      "regimen": "basal-bolus",
+      "differsFrom": [
+        "s3-bb-bolus"
+      ]
+    },
+    {
+      "id": "s3-bb-bolus",
+      "for": [
+        "aspart",
+        "lispro",
+        "glulisine",
+        "regular"
+      ],
+      "types": [
+        "t2"
+      ],
+      "advice": "Sahur: adjust to carbohydrate intake; may need a lower dose to avoid hypoglycaemia after the meal. Lunch: omit. Iftar: adjust to carbohydrate intake; take before the main meal.",
+      "source": "S3",
+      "page": "194",
+      "status": "UNVERIFIED",
+      "regimen": "basal-bolus",
+      "differsFrom": [
+        "s4-bb-bolus"
+      ]
+    },
+    {
+      "id": "s4-bb-total-t1",
+      "for": [
+        "nph",
+        "glargine100",
+        "glargine300",
+        "detemir",
+        "degludec",
+        "aspart",
+        "lispro",
+        "glulisine",
+        "regular"
+      ],
+      "types": [
+        "t1"
+      ],
+      "advice": "Total insulin may need a 15-30% reduction from the pre-Ramadan dose.",
+      "source": "S4",
+      "page": "33",
+      "status": "UNVERIFIED",
+      "regimen": "basal-bolus"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "rulings",
+    "title": "Islamic rulings on fasting",
+    "items": [],
+    "links": [
+      {
+        "label": "Federal Territory Mufti: Irsyad Fatwa Edisi Khas Ramadhan Siri ke-224 (Malay)",
+        "url": "https://muftiwp.gov.my/ms/artikel/irsyad-hukum/edisi-ramadhan/5584-irsyad-fatwa-edisi-khas-ramadhan-siri-ke-224-had-sakit-yang-diharuskan-berbuka-puasa"
+      },
+      {
+        "label": "Federal Territory Mufti: Tahqiq al-Masail Siri ke-10 (Malay)",
+        "url": "https://muftiwp.gov.my/ms/artikel/tahqiq-al-masail/5858-tahqiq-al-masail-siri-ke-10-hukum-puasa-bagi-pesakit-kronik-diabetes"
+      }
+    ]
+  },
+  {
+    "id": "meals",
+    "title": "Meal planning",
+    "items": [
+      {
+        "value": "Never skip sahur. Eat a balanced meal with enough carbohydrate, as late as possible before Imsak.",
+        "source": "S4",
+        "page": "24",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Do not delay iftar. Limit sugary foods; 1-2 dates at the start may be counted in the carbohydrate exchange. Have the main meal after Maghrib prayers.",
+        "source": "S4",
+        "page": "24",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Supper after Tarawih can replace a pre-bed snack.",
+        "source": "S4",
+        "page": "24",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Include fruit, vegetables and high-fibre carbohydrates. Limit fried, fatty and very salty food.",
+        "source": "S4",
+        "page": "24",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Replace lost fluid: aim for 8 glasses a day and choose sugar-free drinks.",
+        "source": "S4",
+        "page": "24",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "activity",
+    "title": "Physical activity",
+    "items": [
+      {
+        "value": "Do light to moderate exercise regularly. Avoid rigorous exercise while fasting because of the risk of hypoglycaemia.",
+        "source": "S3",
+        "page": "191",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Exercise is best 1-2 hours after iftar. Tarawih prayers count as physical activity.",
+        "source": "S3",
+        "page": "192",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "smbg",
+    "title": "Self-monitoring of blood glucose",
+    "items": [
+      {
+        "value": "Monitor regularly, and whenever feeling unwell or having symptoms of hypoglycaemia. How often depends on risk and medication.",
+        "source": "S4",
+        "page": "20",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Premixed twice daily or mealtime insulin: check before and after sahur, at mid-day, before iftar, and after iftar or before bed.",
+        "source": "S3",
+        "page": "192",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "breakFast",
+    "title": "When to break the fast",
+    "items": [
+      {
+        "value": "Blood glucose below 3.3 mmol/L at any time.",
+        "source": "S3",
+        "page": "191",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Blood glucose below 3.9 mmol/L in the first few hours of fasting, especially on a sulphonylurea, meglitinide or insulin.",
+        "source": "S3",
+        "page": "191",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Blood glucose above 16.7 mmol/L at any time.",
+        "source": "S3",
+        "page": "191",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Symptoms of hypoglycaemia or severe dehydration, such as giddiness, fainting or confusion.",
+        "source": "S3",
+        "page": "191",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "For hypoglycaemia, end the fast and take simple carbohydrate.",
+        "source": "S4",
+        "page": "25",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "special",
+    "title": "Special populations",
+    "items": [
+      {
+        "value": "Pregnancy with any type of diabetes is classified as high risk.",
+        "source": "S1",
+        "page": "text",
+        "status": "UNVERIFIED"
+      },
+      {
+        "value": "Acute kidney injury is a risk in people prone to dehydration, particularly older people and those with impaired kidney function.",
+        "source": "S3",
+        "page": "190",
+        "status": "UNVERIFIED"
+      }
+    ]
+  }
+]

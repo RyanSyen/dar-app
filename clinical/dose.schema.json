@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Drugs and Ramadan dose statements",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["drugs", "rules"],
+  "properties": {
+    "drugs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/drug" } },
+    "rules": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/rule" } }
+  },
+  "$defs": {
+    "drug": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "drugClass", "unit"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "drugClass": { "type": "string", "minLength": 1 },
+        "unit": { "enum": ["mg", "U", null], "description": "null: the clinician picks the unit" },
+        "insulinRole": { "enum": ["basal", "bolus", "premixed", "fixed"] }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "for", "types", "advice", "source", "page", "status"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "for": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "types": { "type": "array", "minItems": 1, "items": { "enum": ["t1", "t2"] } },
+        "regimen": { "enum": ["basal-only", "basal-bolus", "premixed"] },
+        "frequency": { "enum": ["OD", "BD", "TDS"], "description": "Absent: any frequency" },
+        "differsFrom": { "type": "array", "items": { "type": "string" } },
+        "advice": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "page": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["UNVERIFIED", "REVIEWED"] },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      },
+      "if": { "properties": { "status": { "const": "REVIEWED" } } },
+      "then": { "required": ["reviewer", "date"] }
+    }
+  }
+}

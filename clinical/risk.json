@@ -1,0 +1,587 @@
+[
+  {
+    "id": "pregnancy",
+    "label": "Pregnancy with any type of diabetes",
+    "select": "one",
+    "options": [
+      {
+        "id": "yes",
+        "label": "Yes",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "no",
+        "label": "No",
+        "value": 0,
+        "source": "DaRApp",
+        "page": "Risk calculator, question 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "type",
+    "label": "Type of diabetes",
+    "select": "one",
+    "options": [
+      {
+        "id": "t2",
+        "label": "Type 2 diabetes or any other type of diabetes",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "t1",
+        "label": "Type 1 diabetes or LADA",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "frailty",
+    "label": "Cognitive function, frailty and age",
+    "select": "one",
+    "options": [
+      {
+        "id": "normal",
+        "label": "Normal cognitive function and no frailty",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "over70alone",
+        "label": "Age > 70 years with no home support",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "mildModerate",
+        "label": "Mild to moderate frailty",
+        "value": 4,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "advanced",
+        "label": "Advanced frailty",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "cognitive",
+        "label": "Impaired cognitive function",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "hypo",
+    "label": "Presence of hypoglycaemia",
+    "select": "one",
+    "options": [
+      {
+        "id": "none",
+        "label": "No hypoglycaemia in last 4 weeks",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "under1",
+        "label": "Hypoglycaemia < 1 time per week",
+        "value": 0.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "w1to2",
+        "label": "1-2 episodes of hypoglycaemia/week",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "w3to5",
+        "label": "3-5 episodes of hypoglycaemia/week",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "w6to7",
+        "label": "6-7 episodes of hypoglycaemia/week",
+        "value": 3,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "daily",
+        "label": "Hypoglycaemia more than once daily",
+        "value": 4,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "severe",
+        "label": "Severe hypoglycaemia during last 4 weeks",
+        "value": 5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "unaware",
+        "label": "Impaired hypoglycaemia awareness",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "nephropathy",
+    "label": "Microvascular complications: nephropathy",
+    "select": "one",
+    "options": [
+      {
+        "id": "over60",
+        "label": "eGFR > 60 mL/min",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "e45to60",
+        "label": "eGFR 45-60 mL/min",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "e30to45",
+        "label": "eGFR 30-45 mL/min",
+        "value": 4,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "under30",
+        "label": "eGFR < 30 mL/min",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "microvascular",
+    "label": "Microvascular complications: neuropathy, foot complications or diabetic retinopathy",
+    "select": "one",
+    "options": [
+      {
+        "id": "n0",
+        "label": "0 microvascular complications",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "n1",
+        "label": "1 microvascular complication",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "n2",
+        "label": "2 microvascular complications",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "n3",
+        "label": "3 microvascular complications",
+        "value": 3,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "macrovascular",
+    "label": "Macrovascular complications",
+    "select": "one",
+    "options": [
+      {
+        "id": "none",
+        "label": "No macrovascular disease",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "stable",
+        "label": "Stable macrovascular disease",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "unstable",
+        "label": "Unstable macrovascular disease",
+        "value": 6.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "labour",
+    "label": "Physical labour",
+    "select": "one",
+    "options": [
+      {
+        "id": "low",
+        "label": "Low intensity",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "moderate",
+        "label": "Moderate intensity",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "high",
+        "label": "High intensity",
+        "value": 4,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "emergencies",
+    "label": "Hyperglycaemic emergencies",
+    "select": "one",
+    "options": [
+      {
+        "id": "none",
+        "label": "No DKA or HHS in the last 6 months",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "m4to6",
+        "label": "DKA or HHS in last 4-6 months",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "m2to3",
+        "label": "DKA or HHS in last 2-3 months",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "lastMonth",
+        "label": "DKA or HHS in the last month",
+        "value": 3.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "treatment",
+    "label": "Type of diabetes treatment (select all that are relevant)",
+    "select": "many",
+    "options": [
+      {
+        "id": "nutritionOrMono",
+        "label": "Nutrition modification only or monotherapy (excluding insulin or sulfonylurea)",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "twoPlus",
+        "label": "2 or more glucose-lowering medications excluding insulin or sulfonylurea",
+        "value": 0.25,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "modernSu",
+        "label": "Modern sulfonylurea (gliclazide, gliclazide MR, glimepiride) or repaglinide",
+        "value": 0.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "glibenclamideGlipizide",
+        "label": "Glibenclamide or glipizide",
+        "value": 0.75,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "shortInsulin",
+        "label": "Short acting insulin",
+        "value": 0.75,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "ultraLongBasal",
+        "label": "Ultra long-acting basal insulin (glargine 300 or degludec)",
+        "value": 0.75,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "standardBasal",
+        "label": "Standard basal insulin (NPH, detemir or glargine 100)",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "aid",
+        "label": "Automated insulin delivery system",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "openLoopPump",
+        "label": "Open loop insulin pump",
+        "value": 1.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "premixedOd",
+        "label": "Once daily premixed insulin",
+        "value": 1.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "premixedMultiple",
+        "label": "Multiple daily premixed insulin injections",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "monitoring",
+    "label": "Glucose monitoring",
+    "select": "one",
+    "options": [
+      {
+        "id": "cgm",
+        "label": "Any type of CGM",
+        "value": -0.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "indicated",
+        "label": "Done as indicated",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "suboptimal",
+        "label": "Suboptimally done",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "notDone",
+        "label": "Not done",
+        "value": 2,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "duration",
+    "label": "Duration of diabetes",
+    "select": "one",
+    "options": [
+      {
+        "id": "under10",
+        "label": "< 10 years",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "y10to20",
+        "label": "10-20 years",
+        "value": 0.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "over20",
+        "label": "> 20 years",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "hba1c",
+    "label": "Level of HbA1c",
+    "select": "one",
+    "options": [
+      {
+        "id": "under7_5",
+        "label": "< 7.5% (< 58 mmol/mol)",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "p7_5to9",
+        "label": "7.5-9% (58-75 mmol/mol)",
+        "value": 0.5,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "over9",
+        "label": "> 9% (> 75 mmol/mol)",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "education",
+    "label": "Fasting focused education",
+    "select": "one",
+    "options": [
+      {
+        "id": "yes",
+        "label": "Yes",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "no",
+        "label": "No",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  {
+    "id": "fastingHours",
+    "label": "Fasting hours",
+    "select": "one",
+    "options": [
+      {
+        "id": "under16",
+        "label": "< 16 hours",
+        "value": 0,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      },
+      {
+        "id": "over16",
+        "label": "16 hours or more",
+        "value": 1,
+        "source": "S1",
+        "page": "Figure 1",
+        "status": "UNVERIFIED"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "low": {
+    "value": "Fasting is probably safe, with medical evaluation, medication adjustment and strict monitoring.",
+    "source": "S1",
+    "page": "Figure 3",
+    "status": "UNVERIFIED"
+  },
+  "moderate": {
+    "value": "Safety of fasting is uncertain. Needs medical evaluation, medication adjustment and strict monitoring.",
+    "source": "S1",
+    "page": "Figure 3",
+    "status": "UNVERIFIED"
+  },
+  "high": {
+    "value": "Fasting is probably unsafe. Advise against fasting.",
+    "source": "S1",
+    "page": "Figure 3",
+    "status": "UNVERIFIED"
+  },
+  "followUp": {
+    "value": "Follow up after Ramadan: check HbA1c, blood pressure and lipids, readjust medication where appropriate, and revert to the pre-Ramadan regimen.",
+    "source": "S4",
+    "page": "vi",
+    "status": "UNVERIFIED"
+  }
+}
